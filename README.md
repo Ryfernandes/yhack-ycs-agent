@@ -1,4 +1,4 @@
-# YHack 2026:` y/cs Agent
+# YHack 2026: y/cs Agent
 
 This is a project for YHack 2026. It is a collection of personal AI agents to run off of my home PC and the cloud that will automate tasks and workflows for me on the executive side of y/cs. This may include:
 
