@@ -26,6 +26,17 @@ This role is for students working directly on current or upcoming y/cs products.
 
 This is the beginner-friendly training path. It is described as a development program that helps students build the skills needed to eventually work on one of y/cs's products.
 
+## Membership Totals
+
+Based on the website, the Yale Computer Society has over 350 general members. Among these, they are broken into the following categories:
+
+- 120 developers working on y/cs projects
+- 10 board members
+- 10 team leads
+- 5 catalyst mentors
+- 50 catalyst program mentees
+- 20 participants in y/cs incubator
+
 ## Application process
 
 The public process has three stages:
